@@ -8,7 +8,7 @@
 #   - all
 registries:
 - type: standard
-  ref: v4.596.0 # renovate: depName=aquaproj/aqua-registry
+  ref: v4.599.0 # renovate: depName=aquaproj/aqua-registry
 packages:
 - name: x-motemen/ghq@v1.12.0
 - name: peco/peco@v0.6.0
@@ -18,26 +18,26 @@ packages:
 - name: noborus/xlsxsql@v0.5.3
 - name: direnv/direnv@v2.38.2
 #- name: kellyjonbrazil/jc@v1.25.7
-- name: gohugoio/hugo@v0.170.1
+- name: gohugoio/hugo@v0.172.0
 - name: mikefarah/yq@v4.54.3
 - name: google/jsonnet@v0.20.0
-- name: CircleCI-Public/circleci-cli@v1.20.0
+- name: CircleCI-Public/circleci-cli@v1.23.0
 - name: tfutils/tfenv@v3.2.2
 - name: terraform-linters/tflint@v0.66.0
 - name: aquasecurity/tfsec@v1.28.14
-- name: aquasecurity/trivy@v0.76.2
-- name: kayac/ecspresso@v3.0.0
+- name: aquasecurity/trivy@v0.77.0
+- name: kayac/ecspresso@v3.0.1
 - name: fujiwara/lambroll@v1.6.1
 - name: fujiwara/ecsta@v0.8.2
-- name: fujiwara/tfstate-lookup@v1.12.2
+- name: fujiwara/tfstate-lookup@v1.12.3
 - name: fujiwara/cfft@v0.8.2
 - name: fujiwara/maprobe@v0.10.4
-- name: Songmu/ecschedule@v0.21.1
+- name: Songmu/ecschedule@v0.21.3
 - name: knqyf263/utern@v0.1.6
 #- name: hashicorp/vault@v2.0.1
 - name: TomWright/dasel@v3.11.2
 - name: nektos/act@v0.2.99
-- name: cli/cli@v2.106.0 # gh
+- name: cli/cli@v2.106.1 # gh
 - name: volta-cli/volta@v2.0.2
 - name: getsops/sops@v3.13.3
 - name: suzuki-shunsuke/tfcmt@v4.14.21
@@ -48,18 +48,18 @@ packages:
 - name: k1LoW/runn@v1.11.2
 - name: stateful/runme@v3.17.8
 #- name: playwright-community/playwright-go@v0.6100.0
-- name: pulumi/pulumi@v3.278.0
+- name: pulumi/pulumi@v3.279.0
 - name: tofuutils/tenv@v4.16.9
 - name: sigstore/cosign@v3.1.6
 - name: terramate-io/terramate@v0.17.4
-- name: gruntwork-io/terragrunt@v1.2.3
+- name: gruntwork-io/terragrunt@v1.2.4
 - name: tgenv/tgenv@v1.3.0
 - name: stern/stern@v1.35.0
 - name: 1password/cli@v2.30.3
-- name: aws/aws-cli@2.42.5
+- name: aws/aws-cli@2.43.5
 - name: aws/session-manager-plugin@1.2.896.0
 - name: Versent/saml2aws@v2.36.19
-- name: go-task/task@v3.54.0
+- name: go-task/task@v3.55.0
 - name: duckdb/duckdb@v2.0.1
 - name: aws/copilot-cli@v1.34.1
 - name: aws/aws-sam-cli@v1.174.1
